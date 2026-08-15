@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ibuprofeno 400mg x20",
+    "categoria": "Analgesicos",
+    "precio": 3200,
+    "stock": 15,
+    "emoji": "💊"
+  },
+  {
+    "id": 2,
+    "nombre": "Paracetamol 500mg x10",
+    "categoria": "Analgesicos",
+    "precio": 1800,
+    "stock": 20,
+    "emoji": "💊"
+  },
+  {
+    "id": 3,
+    "nombre": "Alcohol en gel 500ml",
+    "categoria": "Higiene",
+    "precio": 2500,
+    "stock": 0,
+    "emoji": "🧴"
+  },
+  {
+    "id": 4,
+    "nombre": "Barbijos x50",
+    "categoria": "Higiene",
+    "precio": 4500,
+    "stock": 8,
+    "emoji": "😷"
+  },
+  {
+    "id": 5,
+    "nombre": "Termometro digital",
+    "categoria": "Primeros auxilios",
+    "precio": 6900,
+    "stock": 5,
+    "emoji": "🌡️"
+  },
+  {
+    "id": 6,
+    "nombre": "Vendas elasticas x3",
+    "categoria": "Primeros auxilios",
+    "precio": 2100,
+    "stock": 12,
+    "emoji": "🩹"
+  },
+  {
+    "id": 7,
+    "nombre": "Protector solar FPS50",
+    "categoria": "Cuidado personal",
+    "precio": 8900,
+    "stock": 6,
+    "emoji": "🧴"
+  },
+  {
+    "id": 8,
+    "nombre": "Multivitaminico x30",
+    "categoria": "Cuidado personal",
+    "precio": 7400,
+    "stock": 3,
+    "emoji": "🍊"
+  },
+  {
+    "id": 9,
+    "nombre": "Jarabe para la tos 120ml",
+    "categoria": "Analgesicos",
+    "precio": 3900,
+    "stock": 10,
+    "emoji": "🍯"
+  },
+  {
+    "id": 10,
+    "nombre": "Guantes de latex x100",
+    "categoria": "Higiene",
+    "precio": 5200,
+    "stock": 7,
+    "emoji": "🧤"
+  }
+]

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia</title>
+
+    <!-- Fuentes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Librería SweetAlert2: la usamos para reemplazar los "confirm" y "alert" -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+
+    <!-- Librería Toastify: la usamos para mostrar avisos rapidos (tipo "agregado al carrito") -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js" defer></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <header class="header">
+        <div class="header__marca">
+            <span class="header__cruz">+</span>
+            <div>
+                <h1 class="header__titulo">Farmacia del Doctor Ahorro</h1>
+                <p class="header__slogan">Tu farmacia de confianza, a la vuelta de tu casa</p>
+            </div>
+        </div>
+        <button id="btnAbrirCarrito" class="header__boton-carrito">
+            🛒 Carrito <span id="contadorCarrito" class="header__contador">0</span>
+        </button>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- ============ FILTRO DE CATEGORIAS ============ -->
+        <section class="filtro">
+            <label for="selectCategoria">Filtrar por categoria:</label>
+            <select id="selectCategoria">
+                <option value="todas">Todas las categorias</option>
+                <option value="Analgesicos">Analgesicos</option>
+                <option value="Higiene">Higiene</option>
+                <option value="Primeros auxilios">Primeros auxilios</option>
+                <option value="Cuidado personal">Cuidado personal</option>
+            </select>
+        </section>
+
+        <!-- ============ CATALOGO DE PRODUCTOS ============ -->
+        <!-- Acá se van a insertar las tarjetas de productos por JavaScript, -->
+        <!-- leyendo la info desde productos.json con fetch -->
+        <section id="catalogo" class="catalogo">
+            <p class="catalogo__cargando">Cargando productos...</p>
+        </section>
+
+    </main>
+
+    <!-- ============ PANEL LATERAL DEL CARRITO ============ -->
+    <aside id="panelCarrito" class="panel-carrito">
+        <div class="panel-carrito__header">
+            <h2>Tu carrito</h2>
+            <button id="btnCerrarCarrito" class="panel-carrito__cerrar">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="panel-carrito__lista">
+            <p class="panel-carrito__vacio">Todavia no agregaste nada</p>
+        </div>
+
+        <div class="panel-carrito__footer">
+            <p class="panel-carrito__total">Total: <span id="totalCarrito">$0</span></p>
+            <button id="btnFinalizarCompra" class="panel-carrito__boton-comprar" disabled>
+                Finalizar compra
+            </button>
+        </div>
+    </aside>
+
+    <!-- Fondo oscuro que aparece atrás del panel cuando esta abierto -->
+    <div id="fondoOscuro" class="fondo-oscuro"></div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
